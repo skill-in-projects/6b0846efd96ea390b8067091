@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <rect width="120" height="120" rx="24" fill="#1e3a8a"/>
+  <ellipse cx="60" cy="60" rx="46" ry="18" fill="none" stroke="#60a5fa" stroke-width="5"/>
+  <ellipse cx="60" cy="60" rx="46" ry="18" fill="none" stroke="#93c5fd" stroke-width="5" transform="rotate(60 60 60)"/>
+  <circle cx="60" cy="60" r="9" fill="#2563eb"/>
+  <text x="60" y="66" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff">PH</text>
+</svg>
