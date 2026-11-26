@@ -1,0 +1,9 @@
+{
+  "name": "Physics Helper",
+  "brief": "A study companion for physics class. Students look up the key formula for each topic and test themselves with a practice question. The dashboard shows a student's sample progress by topic and by day.",
+  "pages": [
+    {"name": "Home", "path": "/"},
+    {"name": "Topics", "path": "/#/topics"},
+    {"name": "Dashboard", "path": "/#/dashboard"}
+  ]
+}
